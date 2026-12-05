@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.huluapp.serafelagi",
+        "sha256_cert_fingerprints": ["89:A5:18:35:06:53:84:9C:1D:FE:67:4E:3A:87:6F:C0:A0:E7:16:43:17:AC:51:92:FC:F9:CB:66:44:17:27:D7"]
+      }
+    }]
